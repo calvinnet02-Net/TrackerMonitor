@@ -24,6 +24,7 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         db = new DatabaseHelper(this);
         buildScreen();
+        UpdateScheduler.schedule(getApplicationContext());
         refresh();
     }
 
