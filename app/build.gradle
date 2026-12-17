@@ -7,6 +7,10 @@ android {
     namespace 'com.calvin.trackermonitor'
     compileSdk 35
 
+    buildFeatures {
+        buildConfig true
+    }
+
     defaultConfig {
         applicationId 'com.calvin.trackermonitor'
         minSdk 26
